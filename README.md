@@ -383,9 +383,6 @@ All key parameters are at the top of each module:
   caches at `~/.cache/warp/1.12.0/`). Subsequent runs ~0.5 ms.
 - **Blender version:** 5.0.1 via snap (`/snap/bin/blender`) has native USD
   import. The system apt Blender 3.0.1 does not — always use the snap binary.
-- **UV layer name:** Blender imports the USD `st` primvar as a UV layer named
-  `st`. The material scripts explicitly set `wall.data.uv_layers.active` to
-  `st` before rendering.
 - **usdview launch:** Use `QT_QPA_PLATFORM=xcb` to force X11 mode on systems
   with both X11 and Wayland active. The bundled Python 3.12 in `~/usd_root/`
   is used because usdview requires exactly Python 3.12.
